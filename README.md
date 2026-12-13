@@ -1,6 +1,6 @@
 # 2804 无刷关节电机与 FOC 驱动板
 
-[在立创开源广场查看硬件项目](https://oshwhub.com/jakzz/project_omrobywc)
+立创开源连接：<https://oshwhub.com/jakzz/project_omrobywc>
 
 这套关节用的是 2804 中空轴无刷电机，配了两级行星减速器。驱动板用 12 V 供电，主控是 STM32G474CBT6。上位机通过 CAN 下发电流、速度或位置目标，驱动板按控制模式运行相应的闭环。
 
